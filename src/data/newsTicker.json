@@ -1,0 +1,44 @@
+{
+  "news1": {
+    "id": "news1",
+    "text": "🔴 ALERT: Heavy rainfall expected in coastal regions. Stay updated with local authorities.",
+    "priority": 1,
+    "timestamp": "2024-02-20T08:00:00Z",
+    "active": true
+  },
+  "news2": {
+    "id": "news2",
+    "text": "⚠️ Earthquake drill scheduled for March 5th across all schools and government buildings.",
+    "priority": 2,
+    "timestamp": "2024-02-19T10:30:00Z",
+    "active": true
+  },
+  "news3": {
+    "id": "news3",
+    "text": "📢 New disaster preparedness training videos now available. Check the Training Videos section.",
+    "priority": 3,
+    "timestamp": "2024-02-18T14:00:00Z",
+    "active": true
+  },
+  "news4": {
+    "id": "news4",
+    "text": "🌊 Flood warning issued for low-lying areas near major rivers. Evacuate if advised by authorities.",
+    "priority": 1,
+    "timestamp": "2024-02-20T06:00:00Z",
+    "active": true
+  },
+  "news5": {
+    "id": "news5",
+    "text": "✅ Complete the mock drills to test your disaster preparedness knowledge and earn certificates.",
+    "priority": 3,
+    "timestamp": "2024-02-17T09:00:00Z",
+    "active": true
+  },
+  "news6": {
+    "id": "news6",
+    "text": "🏥 Emergency helpline numbers: National - 112, Disaster Management - 1078, Ambulance - 108",
+    "priority": 2,
+    "timestamp": "2024-02-16T12:00:00Z",
+    "active": true
+  }
+}

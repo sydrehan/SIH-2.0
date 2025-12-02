@@ -1,0 +1,292 @@
+{
+  "earthquake": [
+    {
+      "id": "eq_do_1",
+      "type": "do",
+      "category": "Earthquake",
+      "description": "Drop, Cover, and Hold On during shaking",
+      "icon": "shield-check"
+    },
+    {
+      "id": "eq_do_2",
+      "type": "do",
+      "category": "Earthquake",
+      "description": "Stay indoors until shaking stops",
+      "icon": "home"
+    },
+    {
+      "id": "eq_do_3",
+      "type": "do",
+      "category": "Earthquake",
+      "description": "Keep emergency supplies ready",
+      "icon": "package"
+    },
+    {
+      "id": "eq_do_4",
+      "type": "do",
+      "category": "Earthquake",
+      "description": "Secure heavy furniture to walls",
+      "icon": "anchor"
+    },
+    {
+      "id": "eq_dont_1",
+      "type": "dont",
+      "category": "Earthquake",
+      "description": "Don't run outside during shaking",
+      "icon": "x-circle"
+    },
+    {
+      "id": "eq_dont_2",
+      "type": "dont",
+      "category": "Earthquake",
+      "description": "Don't use elevators after earthquake",
+      "icon": "alert-triangle"
+    },
+    {
+      "id": "eq_dont_3",
+      "type": "dont",
+      "category": "Earthquake",
+      "description": "Don't stand in doorways",
+      "icon": "door-closed"
+    },
+    {
+      "id": "eq_dont_4",
+      "type": "dont",
+      "category": "Earthquake",
+      "description": "Don't light matches if you smell gas",
+      "icon": "flame"
+    }
+  ],
+  "flood": [
+    {
+      "id": "fl_do_1",
+      "type": "do",
+      "category": "Flood",
+      "description": "Move to higher ground immediately",
+      "icon": "arrow-up"
+    },
+    {
+      "id": "fl_do_2",
+      "type": "do",
+      "category": "Flood",
+      "description": "Monitor weather and flood warnings",
+      "icon": "radio"
+    },
+    {
+      "id": "fl_do_3",
+      "type": "do",
+      "category": "Flood",
+      "description": "Turn off utilities if instructed",
+      "icon": "power"
+    },
+    {
+      "id": "fl_do_4",
+      "type": "do",
+      "category": "Flood",
+      "description": "Store important documents in waterproof containers",
+      "icon": "file-text"
+    },
+    {
+      "id": "fl_dont_1",
+      "type": "dont",
+      "category": "Flood",
+      "description": "Don't walk through moving water",
+      "icon": "droplet"
+    },
+    {
+      "id": "fl_dont_2",
+      "type": "dont",
+      "category": "Flood",
+      "description": "Don't drive through flooded roads",
+      "icon": "car"
+    },
+    {
+      "id": "fl_dont_3",
+      "type": "dont",
+      "category": "Flood",
+      "description": "Don't touch electrical equipment if wet",
+      "icon": "zap"
+    },
+    {
+      "id": "fl_dont_4",
+      "type": "dont",
+      "category": "Flood",
+      "description": "Don't return home until authorities say it's safe",
+      "icon": "shield"
+    }
+  ],
+  "cyclone": [
+    {
+      "id": "cy_do_1",
+      "type": "do",
+      "category": "Cyclone",
+      "description": "Stay indoors in a safe room",
+      "icon": "home"
+    },
+    {
+      "id": "cy_do_2",
+      "type": "do",
+      "category": "Cyclone",
+      "description": "Secure outdoor items and furniture",
+      "icon": "lock"
+    },
+    {
+      "id": "cy_do_3",
+      "type": "do",
+      "category": "Cyclone",
+      "description": "Keep emergency supplies and battery radio",
+      "icon": "battery"
+    },
+    {
+      "id": "cy_do_4",
+      "type": "do",
+      "category": "Cyclone",
+      "description": "Evacuate if authorities advise",
+      "icon": "map-pin"
+    },
+    {
+      "id": "cy_dont_1",
+      "type": "dont",
+      "category": "Cyclone",
+      "description": "Don't go outside during the eye of the storm",
+      "icon": "eye-off"
+    },
+    {
+      "id": "cy_dont_2",
+      "type": "dont",
+      "category": "Cyclone",
+      "description": "Don't use candles for lighting",
+      "icon": "flame"
+    },
+    {
+      "id": "cy_dont_3",
+      "type": "dont",
+      "category": "Cyclone",
+      "description": "Don't stay near windows or glass doors",
+      "icon": "square"
+    },
+    {
+      "id": "cy_dont_4",
+      "type": "dont",
+      "category": "Cyclone",
+      "description": "Don't ignore evacuation orders",
+      "icon": "alert-octagon"
+    }
+  ],
+  "landslide": [
+    {
+      "id": "ls_do_1",
+      "type": "do",
+      "category": "Landslide",
+      "description": "Watch for warning signs like cracks",
+      "icon": "eye"
+    },
+    {
+      "id": "ls_do_2",
+      "type": "do",
+      "category": "Landslide",
+      "description": "Move away perpendicular to the flow",
+      "icon": "corner-up-right"
+    },
+    {
+      "id": "ls_do_3",
+      "type": "do",
+      "category": "Landslide",
+      "description": "Alert neighbors and authorities",
+      "icon": "bell"
+    },
+    {
+      "id": "ls_do_4",
+      "type": "do",
+      "category": "Landslide",
+      "description": "Plant trees to stabilize slopes",
+      "icon": "tree-pine"
+    },
+    {
+      "id": "ls_dont_1",
+      "type": "dont",
+      "category": "Landslide",
+      "description": "Don't build on steep slopes",
+      "icon": "triangle"
+    },
+    {
+      "id": "ls_dont_2",
+      "type": "dont",
+      "category": "Landslide",
+      "description": "Don't remove vegetation from slopes",
+      "icon": "scissors"
+    },
+    {
+      "id": "ls_dont_3",
+      "type": "dont",
+      "category": "Landslide",
+      "description": "Don't return until area is declared safe",
+      "icon": "shield-off"
+    },
+    {
+      "id": "ls_dont_4",
+      "type": "dont",
+      "category": "Landslide",
+      "description": "Don't ignore unusual sounds or ground movement",
+      "icon": "volume-2"
+    }
+  ],
+  "fire": [
+    {
+      "id": "fi_do_1",
+      "type": "do",
+      "category": "Fire",
+      "description": "Install smoke detectors on every floor",
+      "icon": "alert-circle"
+    },
+    {
+      "id": "fi_do_2",
+      "type": "do",
+      "category": "Fire",
+      "description": "Have fire extinguishers accessible",
+      "icon": "shield"
+    },
+    {
+      "id": "fi_do_3",
+      "type": "do",
+      "category": "Fire",
+      "description": "Create and practice escape plan",
+      "icon": "map"
+    },
+    {
+      "id": "fi_do_4",
+      "type": "do",
+      "category": "Fire",
+      "description": "Crawl low under smoke",
+      "icon": "arrow-down"
+    },
+    {
+      "id": "fi_dont_1",
+      "type": "dont",
+      "category": "Fire",
+      "description": "Don't use water on electrical fires",
+      "icon": "droplet-off"
+    },
+    {
+      "id": "fi_dont_2",
+      "type": "dont",
+      "category": "Fire",
+      "description": "Don't open hot doors",
+      "icon": "door-open"
+    },
+    {
+      "id": "fi_dont_3",
+      "type": "dont",
+      "category": "Fire",
+      "description": "Don't go back inside for belongings",
+      "icon": "x-square"
+    },
+    {
+      "id": "fi_dont_4",
+      "type": "dont",
+      "category": "Fire",
+      "description": "Don't use elevators during fire",
+      "icon": "square-slash"
+    }
+  ]
+}

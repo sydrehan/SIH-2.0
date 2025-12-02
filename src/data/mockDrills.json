@@ -1,0 +1,356 @@
+{
+  "drill1": {
+    "id": "drill1",
+    "title": "Earthquake Preparedness Quiz",
+    "category": "Earthquake",
+    "description": "Test your knowledge about earthquake safety and preparedness",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What should you do immediately when you feel an earthquake?",
+        "options": [
+          "Run outside",
+          "Drop, Cover, and Hold On",
+          "Stand in a doorway",
+          "Call emergency services"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q2",
+        "question": "Where is the safest place to be during an earthquake indoors?",
+        "options": [
+          "Near windows",
+          "Under a sturdy table or desk",
+          "In an elevator",
+          "Near heavy furniture"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q3",
+        "question": "What should you include in an earthquake emergency kit?",
+        "options": [
+          "Only water",
+          "Only food",
+          "Water, food, first aid, flashlight, and radio",
+          "Just a phone charger"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": "q4",
+        "question": "How long should you hold on during an earthquake?",
+        "options": [
+          "5 seconds",
+          "Until the shaking stops",
+          "30 seconds",
+          "1 minute"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q5",
+        "question": "What should you do if you're driving during an earthquake?",
+        "options": [
+          "Speed up to get home quickly",
+          "Stop under a bridge",
+          "Pull over to a clear area and stay in the car",
+          "Keep driving normally"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": "q6",
+        "question": "After an earthquake, what should you check first?",
+        "options": [
+          "Your phone messages",
+          "Gas leaks and structural damage",
+          "Your social media",
+          "The TV news"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q7",
+        "question": "How often should you practice earthquake drills?",
+        "options": [
+          "Never",
+          "Once a year",
+          "At least twice a year",
+          "Only after an earthquake"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": "q8",
+        "question": "What is an aftershock?",
+        "options": [
+          "The main earthquake",
+          "A smaller earthquake that follows the main one",
+          "A warning before an earthquake",
+          "A type of building damage"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q9",
+        "question": "Should you use elevators after an earthquake?",
+        "options": [
+          "Yes, always",
+          "No, use stairs instead",
+          "Only if you're in a hurry",
+          "Yes, if they seem to work"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q10",
+        "question": "What magnitude earthquake is considered major?",
+        "options": [
+          "3.0 or higher",
+          "5.0 or higher",
+          "7.0 or higher",
+          "9.0 or higher"
+        ],
+        "correctAnswer": 2
+      }
+    ]
+  },
+  "drill2": {
+    "id": "drill2",
+    "title": "Flood Safety Quiz",
+    "category": "Flood",
+    "description": "Assess your understanding of flood preparedness and response",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "How much water can move a car?",
+        "options": [
+          "6 inches",
+          "12 inches",
+          "24 inches",
+          "36 inches"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q2",
+        "question": "What should you do if you receive a flood warning?",
+        "options": [
+          "Wait and see",
+          "Evacuate immediately to higher ground",
+          "Go to the basement",
+          "Stay near the river"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q3",
+        "question": "Is it safe to walk through moving water?",
+        "options": [
+          "Yes, if it's shallow",
+          "No, 6 inches can knock you down",
+          "Yes, if you're strong",
+          "Only during daytime"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q4",
+        "question": "What should you do with utilities during a flood?",
+        "options": [
+          "Leave them on",
+          "Turn off gas, electricity, and water",
+          "Only turn off water",
+          "Wait for authorities"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q5",
+        "question": "Where should you store important documents?",
+        "options": [
+          "In the basement",
+          "On the first floor",
+          "In waterproof containers on upper floors",
+          "In the garage"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": "q6",
+        "question": "What does a flash flood warning mean?",
+        "options": [
+          "Flooding is possible",
+          "Flooding is occurring or imminent",
+          "It might rain",
+          "Flooding happened yesterday"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q7",
+        "question": "Should you drive through flooded roads?",
+        "options": [
+          "Yes, if you have a big vehicle",
+          "No, turn around don't drown",
+          "Yes, if you drive slowly",
+          "Only at night"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q8",
+        "question": "What should be in a flood emergency kit?",
+        "options": [
+          "Only food",
+          "Water, food, medications, flashlight, radio, batteries",
+          "Just a phone",
+          "Only clothes"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q9",
+        "question": "When is it safe to return home after a flood?",
+        "options": [
+          "As soon as the rain stops",
+          "When authorities say it's safe",
+          "After 24 hours",
+          "When you want to"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q10",
+        "question": "What should you do with flood-damaged food?",
+        "options": [
+          "Eat it if it looks okay",
+          "Throw it away",
+          "Wash and eat it",
+          "Freeze it"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  "drill3": {
+    "id": "drill3",
+    "title": "Cyclone Awareness Quiz",
+    "category": "Cyclone",
+    "description": "Test your cyclone preparedness knowledge",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What is a cyclone called in the Atlantic Ocean?",
+        "options": [
+          "Typhoon",
+          "Hurricane",
+          "Tornado",
+          "Storm"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q2",
+        "question": "What should you do when a cyclone warning is issued?",
+        "options": [
+          "Go to the beach",
+          "Secure your home and evacuate if told",
+          "Ignore it",
+          "Have a party"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q3",
+        "question": "Where is the safest room during a cyclone?",
+        "options": [
+          "Room with large windows",
+          "Interior room without windows",
+          "Garage",
+          "Balcony"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q4",
+        "question": "What is the eye of a cyclone?",
+        "options": [
+          "The most dangerous part",
+          "The calm center",
+          "The outer edge",
+          "The beginning"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q5",
+        "question": "Should you tape windows during a cyclone?",
+        "options": [
+          "Yes, it prevents all damage",
+          "No, use shutters or boards instead",
+          "Only tape the corners",
+          "Tape is the best protection"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q6",
+        "question": "What causes the most cyclone deaths?",
+        "options": [
+          "Wind",
+          "Storm surge and flooding",
+          "Lightning",
+          "Hail"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q7",
+        "question": "When is cyclone season in India?",
+        "options": [
+          "January to March",
+          "April to December",
+          "Only in summer",
+          "Year-round"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q8",
+        "question": "What should you do if the eye passes over?",
+        "options": [
+          "Go outside",
+          "Stay inside, the storm will return",
+          "Start cleanup",
+          "Leave your shelter"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q9",
+        "question": "How are cyclones categorized?",
+        "options": [
+          "By size",
+          "By wind speed",
+          "By rainfall",
+          "By duration"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q10",
+        "question": "What should you do with outdoor items before a cyclone?",
+        "options": [
+          "Leave them outside",
+          "Bring them inside or secure them",
+          "Tie them down lightly",
+          "Put them in the yard"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  }
+}

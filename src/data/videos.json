@@ -1,0 +1,62 @@
+{
+  "video1": {
+    "id": "video1",
+    "title": "Earthquake Safety: Drop, Cover, and Hold On",
+    "category": "Earthquake",
+    "description": "Learn the essential steps to protect yourself during an earthquake. This video demonstrates the proper Drop, Cover, and Hold On technique.",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=400",
+    "videoUrl": "https://www.youtube.com/embed/BLEPakj1YTY",
+    "duration": "5:30",
+    "uploadedAt": "2024-01-10T10:00:00Z"
+  },
+  "video2": {
+    "id": "video2",
+    "title": "Preparing Your Home for Earthquakes",
+    "category": "Earthquake",
+    "description": "Discover how to secure your home and create an earthquake emergency kit to keep your family safe.",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400",
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "duration": "8:15",
+    "uploadedAt": "2024-01-12T14:30:00Z"
+  },
+  "video3": {
+    "id": "video3",
+    "title": "Flood Preparedness and Response",
+    "category": "Flood",
+    "description": "Essential information about flood warnings, evacuation procedures, and how to stay safe during flooding.",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1547683905-f686c993aae5?w=400",
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "duration": "6:45",
+    "uploadedAt": "2024-01-15T09:20:00Z"
+  },
+  "video4": {
+    "id": "video4",
+    "title": "Cyclone Safety Measures",
+    "category": "Cyclone",
+    "description": "Learn how to prepare for cyclones, understand warning systems, and protect yourself during a cyclone.",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1527482797697-8795b05a13fe?w=400",
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "duration": "7:20",
+    "uploadedAt": "2024-01-18T11:00:00Z"
+  },
+  "video5": {
+    "id": "video5",
+    "title": "Landslide Awareness and Prevention",
+    "category": "Landslide",
+    "description": "Understanding landslide risks, warning signs, and how to respond when a landslide occurs.",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1464207687429-7505649dae38?w=400",
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "duration": "5:50",
+    "uploadedAt": "2024-01-20T15:45:00Z"
+  },
+  "video6": {
+    "id": "video6",
+    "title": "Fire Safety in Your Home",
+    "category": "Fire",
+    "description": "Critical fire safety tips, escape planning, and how to use fire extinguishers effectively.",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1583445095369-9c651e7e5d34?w=400",
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "duration": "6:10",
+    "uploadedAt": "2024-01-22T13:15:00Z"
+  }
+}

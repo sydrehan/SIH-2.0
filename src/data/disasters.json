@@ -1,0 +1,134 @@
+{
+  "disaster1": {
+    "id": "disaster1",
+    "type": "Earthquake",
+    "location": "Delhi NCR",
+    "lat": 28.6139,
+    "lng": 77.2090,
+    "severity": "High",
+    "lastUpdated": "2024-02-20T10:00:00Z",
+    "info": "Delhi NCR lies in seismic zone IV, indicating high earthquake risk. The region has experienced several moderate earthquakes in the past.",
+    "bestPractices": [
+      "Secure heavy furniture and appliances",
+      "Keep emergency supplies ready",
+      "Know safe spots in each room",
+      "Practice drop, cover, and hold on"
+    ],
+    "safeActions": [
+      "Drop to hands and knees",
+      "Take cover under sturdy furniture",
+      "Hold on until shaking stops",
+      "Stay away from windows and heavy objects"
+    ]
+  },
+  "disaster2": {
+    "id": "disaster2",
+    "type": "Flood",
+    "location": "Assam",
+    "lat": 26.2006,
+    "lng": 92.9376,
+    "severity": "Very High",
+    "lastUpdated": "2024-02-18T14:30:00Z",
+    "info": "Assam experiences annual flooding during monsoon season due to the Brahmaputra river. Flash floods are common in low-lying areas.",
+    "bestPractices": [
+      "Monitor weather forecasts regularly",
+      "Keep important documents in waterproof containers",
+      "Know evacuation routes",
+      "Store emergency supplies on upper floors"
+    ],
+    "safeActions": [
+      "Move to higher ground immediately",
+      "Avoid walking or driving through flood water",
+      "Turn off utilities if instructed",
+      "Listen to emergency broadcasts"
+    ]
+  },
+  "disaster3": {
+    "id": "disaster3",
+    "type": "Cyclone",
+    "location": "Odisha Coast",
+    "lat": 19.8135,
+    "lng": 85.8312,
+    "severity": "High",
+    "lastUpdated": "2024-02-15T09:00:00Z",
+    "info": "Odisha's coastline is highly vulnerable to cyclones, especially during pre-monsoon and post-monsoon seasons.",
+    "bestPractices": [
+      "Track cyclone warnings from IMD",
+      "Secure loose outdoor items",
+      "Stock up on essentials before cyclone season",
+      "Identify nearest cyclone shelter"
+    ],
+    "safeActions": [
+      "Stay indoors in a safe room",
+      "Keep away from windows",
+      "Listen to weather updates",
+      "Evacuate if authorities advise"
+    ]
+  },
+  "disaster4": {
+    "id": "disaster4",
+    "type": "Landslide",
+    "location": "Uttarakhand Hills",
+    "lat": 30.0668,
+    "lng": 79.0193,
+    "severity": "High",
+    "lastUpdated": "2024-02-10T11:20:00Z",
+    "info": "Uttarakhand's hilly terrain makes it prone to landslides, especially during heavy rainfall and after earthquakes.",
+    "bestPractices": [
+      "Avoid building on steep slopes",
+      "Plant trees to stabilize soil",
+      "Monitor for warning signs like cracks",
+      "Have evacuation plan ready"
+    ],
+    "safeActions": [
+      "Move away from the path of landslide",
+      "Go to higher ground perpendicular to flow",
+      "Alert neighbors if you notice warning signs",
+      "Do not return until area is declared safe"
+    ]
+  },
+  "disaster5": {
+    "id": "disaster5",
+    "type": "Earthquake",
+    "location": "Kashmir Valley",
+    "lat": 34.0837,
+    "lng": 74.7973,
+    "severity": "Very High",
+    "lastUpdated": "2024-02-12T16:45:00Z",
+    "info": "Kashmir lies in seismic zone V, the highest risk zone in India. The region has a history of devastating earthquakes.",
+    "bestPractices": [
+      "Ensure buildings follow earthquake-resistant design",
+      "Conduct regular earthquake drills",
+      "Secure water heaters and gas appliances",
+      "Create family emergency communication plan"
+    ],
+    "safeActions": [
+      "If indoors: Drop, cover, and hold on",
+      "If outdoors: Move to open area away from buildings",
+      "If in vehicle: Stop in safe location",
+      "After shaking: Check for injuries and damage"
+    ]
+  },
+  "disaster6": {
+    "id": "disaster6",
+    "type": "Flood",
+    "location": "Kerala",
+    "lat": 10.8505,
+    "lng": 76.2711,
+    "severity": "High",
+    "lastUpdated": "2024-02-08T13:15:00Z",
+    "info": "Kerala experiences heavy monsoon rainfall leading to floods and landslides. Low-lying areas are particularly vulnerable.",
+    "bestPractices": [
+      "Clear drainage systems before monsoon",
+      "Avoid living in flood-prone areas",
+      "Keep emergency contact numbers handy",
+      "Maintain emergency supplies"
+    ],
+    "safeActions": [
+      "Evacuate to relief camps when advised",
+      "Never attempt to cross flowing water",
+      "Stay informed through official channels",
+      "Help elderly and children evacuate first"
+    ]
+  }
+}

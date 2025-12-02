@@ -1,0 +1,72 @@
+{
+  "report1": {
+    "id": "report1",
+    "userId": "user1",
+    "userName": "Rajesh Kumar",
+    "image": "https://images.unsplash.com/photo-1547683905-f686c993aae5?w=400",
+    "description": "Waterlogging observed near the main market area after heavy rainfall. Road is partially blocked.",
+    "location": "Connaught Place, New Delhi",
+    "status": "pending",
+    "timestamp": "2024-02-20T09:30:00Z",
+    "coordinates": {
+      "lat": 28.6315,
+      "lng": 77.2167
+    }
+  },
+  "report2": {
+    "id": "report2",
+    "userId": "user2",
+    "userName": "Priya Sharma",
+    "image": "https://images.unsplash.com/photo-1464207687429-7505649dae38?w=400",
+    "description": "Cracks appearing on hillside near residential area. Potential landslide risk.",
+    "location": "Mussoorie, Uttarakhand",
+    "status": "approved",
+    "timestamp": "2024-02-19T14:15:00Z",
+    "coordinates": {
+      "lat": 30.4598,
+      "lng": 78.0644
+    }
+  },
+  "report3": {
+    "id": "report3",
+    "userId": "user3",
+    "userName": "Amit Patel",
+    "image": "https://images.unsplash.com/photo-1583445095369-9c651e7e5d34?w=400",
+    "description": "Electrical pole damaged and leaning dangerously after storm. Immediate attention required.",
+    "location": "Bhubaneswar, Odisha",
+    "status": "approved",
+    "timestamp": "2024-02-18T16:45:00Z",
+    "coordinates": {
+      "lat": 20.2961,
+      "lng": 85.8245
+    }
+  },
+  "report4": {
+    "id": "report4",
+    "userId": "user1",
+    "userName": "Rajesh Kumar",
+    "image": "https://images.unsplash.com/photo-1527482797697-8795b05a13fe?w=400",
+    "description": "Drainage system blocked causing water accumulation. Needs cleaning before monsoon.",
+    "location": "Sector 18, Noida",
+    "status": "pending",
+    "timestamp": "2024-02-20T11:00:00Z",
+    "coordinates": {
+      "lat": 28.5706,
+      "lng": 77.3272
+    }
+  },
+  "report5": {
+    "id": "report5",
+    "userId": "user2",
+    "userName": "Priya Sharma",
+    "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400",
+    "description": "Old building showing structural damage. May be unsafe during earthquakes.",
+    "location": "Chandni Chowk, Delhi",
+    "status": "rejected",
+    "timestamp": "2024-02-17T10:20:00Z",
+    "coordinates": {
+      "lat": 28.6506,
+      "lng": 77.2303
+    }
+  }
+}
